@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=catppuccin-mocha
+Comment=An Flat Gtk+ theme based on Elegant Design
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=catppuccin-mocha
+MetacityTheme=catppuccin-mocha
+IconTheme==Catppuccin-Mocha
+CursorTheme=Catppuccin-Mocha-Cursors
+ButtonLayout=close,minimize,maximize:menu

@@ -1,0 +1,8 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "Catppuccin-macchiato",
+        "Name": "Catppuccin-macchiato"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": ""
+}
